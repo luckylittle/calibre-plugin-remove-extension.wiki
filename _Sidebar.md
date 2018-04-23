@@ -1,0 +1,1 @@
+[safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795)
