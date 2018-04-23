@@ -22,7 +22,9 @@ During my research, i found that there is a way how to export the books on your 
 
 1. In your Safari android app, download/add the book to `Offline Bookbag`. You can only have three at a time!
 
-2. Copy folder `/data/media/0/Android/data/com.safaribooksonline/files/zips/<USERID?>-<EBOOKID>-xhtml/` from your Android phone to your computer. That is where the offline book is stored.
+![Add to...](https://i.imgur.com/CFVarCE.jpg)
+
+2. Use ES File Explorer to copy folder `/data/media/0/Android/data/com.safaribooksonline/files/zips/<USERID?>-<EBOOKID>-xhtml/` (That is where the offline book is stored) from your Android phone to a different folder and then to your computer.
 
 3. Use [this](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) bash script to prepare files for import to Calibre. Run this script inside the `<USERID?>-<EBOOKID>-xhtml/` folder:
 
@@ -58,29 +60,49 @@ metadata
 safari2go.sh
 ```
 
-4. Use `ebook-edit` binary, go to **Calibre** -> **File** - **Create new, empty book**.
+4. Use `ebook-edit` Calibre binary, go to **Calibre** -> **File** - **Create new, empty book**.
 
 a)
 
 ![Calibre ebook editor](https://i.imgur.com/kY63j4E.png)
 
-b)
+b) Look up author and title in `metadata` file. Enter it here:
 
 ![Create a new book](https://i.imgur.com/a5MxTSg.png)
 
-5. Go to **Tools** - **Arrange into folders** and use the same structure as the above zip/folder!
+5. Import all `xhtml`/`html` files, import `css` file, import all images:
 
-6. Import (x)html and images.
+![Imported text](https://i.imgur.com/ApXXnvE.png)
 
-7. Use my plugin to remove the extensions (rename back to `_xhtml` and `_html`).
+6. Then go to **Tools** - **Arrange into folders** and use the same structure as the folder structure:
 
-8. Sort files based on the metadata (so chapters are in the correct order).
+![Arrange into folders](https://i.imgur.com/Myg0oj2.png)
 
-9. Right-click on the cover image and select `This is ebook cover`.
+7. Use my plugin to remove the extensions of the Text files (rename back to `_xhtml` and `_html` without real extension).Sort files based on the metadata (look at `<spine>` section) (so chapters are in the correct order). Unfortunately this is manual step:
 
-10. Export this ebook to `epub`, `pdf` and `mobi`.
+![After extension removal and sorting](https://i.imgur.com/undefined.png)
 
-11. Open the `epub` in Sigil to make it compatible with Google Play Books.
+Note: Step 7 will ensure pictures will be correctly linked in `xhtml` files.
+
+8. Go back to **Tools** - **Arrange into folders** and remove the Text section:
+
+![Arrange into folders #2](https://i.imgur.com/W3i8CJZ.png)
+
+Note: Step 8 will ensure chapters and links between `xhtml` are correct.
+
+9. Right-click on the cover first `xhtml` and select `Mark [____] as cover page`. Save the ebook.
+
+10. Go to Calibre and make sure the ebook has a cover and you can also download metadata (`Ctrl+D`):
+
+![Calibre](https://i.imgur.com/B8v3gDx.png)
+
+[Optional] 11. You can now **Right-click** - **Convert books** - **Convert individually** and turn your `epub` to `mobi` and `pdf`.
+
+[Optional] 12. Open the `epub` in Sigil to make it compatible with Google Play Books, which sometimes have problems:
+
+![Sigil](https://i.imgur.com/1RgdsBP.png)
+
+# !DO NOT SHARE THESE EBOOKS, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
 ***
 
@@ -92,4 +114,4 @@ To do:
 
 ***
 
-[_v1.0_]
+[_v1.1_]
