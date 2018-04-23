@@ -15,8 +15,10 @@ During my research, i found that there is a way how to export the books on your 
 * [safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795)
 * [Calibre](https://github.com/kovidgoyal/calibre/releases)
 * [Sigil-Ebook](https://github.com/Sigil-Ebook/Sigil/releases)
-* This plugin
+* [My plugin](https://github.com/luckylittle/calibre-plugin-remove-extension)
 * Bash
+
+# !DO NOT SHARE THESE EBOOKS, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
 ## Instructions
 
@@ -80,19 +82,19 @@ b) Look up author and title in `metadata` file. Enter it here:
 
 7. Use my plugin to remove the extensions of the Text files (rename back to `_xhtml` and `_html` without real extension).Sort files based on the metadata (look at `<spine>` section) (so chapters are in the correct order). Unfortunately this is manual step:
 
-![After extension removal and sorting](https://i.imgur.com/undefined.png)
+![After extension removal and sorting](https://i.imgur.com/7HLZExd.png)
 
-Note: Step 7 will ensure pictures will be correctly linked in `xhtml` files.
+_Note: Step 7 will ensure pictures will be correctly linked in `xhtml` files._
 
 8. Go back to **Tools** - **Arrange into folders** and remove the Text section:
 
 ![Arrange into folders #2](https://i.imgur.com/W3i8CJZ.png)
 
-Note: Step 8 will ensure chapters and links between `xhtml` are correct.
+_Note: Step 8 will ensure chapters and links between `xhtml` are correct._
 
 9. Right-click on the cover first `xhtml` and select `Mark [____] as cover page`. Save the ebook.
 
-10. Go to Calibre and make sure the ebook has a cover and you can also download metadata (`Ctrl+D`):
+10. Go to Calibre, import the file and make sure the ebook has a visible cover and eventually you can also download metadata (`Ctrl+D`):
 
 ![Calibre](https://i.imgur.com/B8v3gDx.png)
 
