@@ -92,17 +92,19 @@ _Note: Step 7 will ensure pictures will be correctly linked in `xhtml` files._
 
 _Note: Step 8 will ensure chapters and links between `xhtml` are correct._
 
-9. Right-click on the cover first `xhtml` and select `Mark [____] as cover page`. Save the ebook.
+9. Right-click on the cover - usually first `xhtml` and select `Mark [____] as cover page`. Save the ebook.
 
-10. Go to Calibre, import the file and make sure the ebook has a visible cover and eventually you can also download metadata (`Ctrl+D`):
+10. Go to Calibre, import the file and make sure the ebook has a visible cover (if it does not, you did something wrong) and eventually you can also download missing metadata (`Ctrl+D`):
 
 ![Calibre](https://i.imgur.com/B8v3gDx.png)
 
 [Optional] 11. You can now **Right-click** - **Convert books** - **Convert individually** and turn your `epub` to `mobi` and `pdf`.
 
-[Optional] 12. Open the `epub` in Sigil to make it compatible with Google Play Books, which sometimes have problems:
+[Optional] 12. Open the `epub` in Sigil, press `F7` to validate everything, save the new `epub` to make it compatible with Google Play Books (which sometimes have problems with ebooks from Calibre):
 
 ![Sigil](https://i.imgur.com/1RgdsBP.png)
+
+_Note: I don't know what Sigil does differently (apart from different structure - e.g. `Text`, `Styles`, `Images`, `Fonts`, `Audio`, `Video`, `Misc`, `toc.ncx`, `content.opf`), but it works better with Google Play Books._
 
 # !DO NOT SHARE THESE EBOOKS, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
