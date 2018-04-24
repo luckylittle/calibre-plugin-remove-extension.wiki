@@ -44,9 +44,7 @@ publisher-style.css
 safari2go.sh
 ```
 
-b)
-
-You should end up with:
+b) You should end up with:
 
 ```bash
 .
@@ -74,7 +72,11 @@ b) Look up author and title in `metadata` file. Enter it here:
 
 5. Import all `xhtml`/`html` files, import `css` file, import all images:
 
+a)
+
 ![Imported text](https://i.imgur.com/ApXXnvE.png)
+
+b) Remove default `start.xhtml`
 
 6. Then go to **Tools** - **Arrange into folders** and use the same structure as the folder structure:
 
