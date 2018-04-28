@@ -15,14 +15,14 @@ During my research, i found that there is a way how to export the files on your 
 * [safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) - you'll need to have `xmllint`, `sed`, `wget`, `find`
 * [Calibre v3.21](https://github.com/kovidgoyal/calibre/releases)
 * [Sigil-Ebook v0.9.9](https://github.com/Sigil-Ebook/Sigil/releases)
-* [My plugin v0.0.2](https://github.com/luckylittle/calibre-plugin-remove-extension)
+* My plugin [calibre-plugin-remove-extension v0.0.2](https://github.com/luckylittle/calibre-plugin-remove-extension)
 * Bash
 
 # !DO NOT SHARE THESE EBOOKS IN THE PUBLIC, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
 ## Instructions
 
-1. In your Safari android app, download/add the book to `Offline Bookbag`. You can only have three at a time!
+1. First of all, in your Safari android app, download/add the desired book to your `Offline Bookbag`. _Note: You can only have three at a time!_
 
 ![Add to...](https://i.imgur.com/CFVarCE.jpg)
 
@@ -72,47 +72,49 @@ a) Ebook editor looks like this:
 
 ![Calibre ebook editor](https://i.imgur.com/kY63j4E.png)
 
-b) Look up author and title in `metadata` file. Enter it in the next step:
+b) Look up author(s) and title in `metadata.opf` file. Enter it in the next step:
 
 ![Create a new book](https://i.imgur.com/a5MxTSg.png)
 
-5. Import all `xhtml`/`html` files, import `css` file, import all images:
+5. Import all `xhtml`/`html` files and remove the default `start.xhtml` (comes with empty ebook by default) - **File** - **Import files into book**:
 
-a)
+a) Main window:
 
 ![Imported text](https://i.imgur.com/ApXXnvE.png)
 
-b) Remove default `start.xhtml`
+b) Open `metadata.opf` in **Miscellaneous** and replace everything between `<manifest>` and `</manifest>` with what is in generated `spine.xml` file.
 
-6. Then go to **Tools** - **Arrange into folders** and use the same structure as the folder structure:
+6. Use [my plugin](https://github.com/luckylittle/calibre-plugin-remove-extension) to remove the extensions of the Text files (rename back to `_xhtml` and `_html` - no extension).
 
-![Arrange into folders](https://i.imgur.com/Myg0oj2.png)
+_Note: This step will ensure chapters are in the correct order._
 
-7. Use my plugin to remove the extensions of the Text files (rename back to `_xhtml` and `_html` without real extension).Sort files based on the metadata (look at `<spine>` section) (so chapters are in the correct order). Unfortunately this is manual step:
+a) After extension removal and sorting:
 
 ![After extension removal and sorting](https://i.imgur.com/7HLZExd.png)
 
-_Note: Step 7 will ensure pictures will be correctly linked in `xhtml` files._
+b) Now import `images`, `css` style(s), `fonts` - **File** - **Import files into book**
 
-8. Go back to **Tools** - **Arrange into folders** and remove the Text section:
+7. Then go to **Tools** - **Arrange into folders** and use the same structure as the folder structure (step `3. c)`):
 
-![Arrange into folders #2](https://i.imgur.com/W3i8CJZ.png)
+![Arrange into folders](https://i.imgur.com/Myg0oj2.png)
 
-_Note: Step 8 will ensure chapters and links between `xhtml` are correct._
+_Note: Step 7 will ensure pictures will be correctly linked in `xhtml`/`html` files & chapters and hyperlinks between `xhtml`/`html` are correct._
 
-9. Right-click on the cover - usually first `xhtml` and select `Mark [____] as cover page`. Save the ebook.
+8. Right-click on the cover - usually first `xhtml` and select `Mark [____] as cover page`.
 
-10. Go to Calibre, import the file and make sure the ebook has a visible cover (if it does not, you did something wrong) and eventually you can also download missing metadata (`Ctrl+D`):
+9. Press `F7` to check/validate the book. Ignore warnings `Invalid id` and `mimetype does not match its extension`. All other errors could be a problem and you might need to fix it manually. Save the ebook.
+
+10. Go to Calibre, import the file and make sure the ebook has a visible cover (if it does not, you did something wrong). Open the book and visually check if everything is correct - are the links working? Can you see the images? Is the TOC working? Eventually you can also download missing metadata (`Ctrl+D`):
 
 ![Calibre](https://i.imgur.com/B8v3gDx.png)
 
-[Optional] 11. You can now **Right-click** - **Convert books** - **Convert individually** and turn your `epub` to `mobi` and `pdf`.
+[Optional] 11. You can now **Right-click** - **Convert books** - **Convert individually** and turn your `epub` to `mobi` and `pdf`. Once again validate if the other format(s) are correctly converted. Are the links working? Can you see the images? Is the TOC working?
 
 [Optional] 12. Open the `epub` in Sigil, press `F7` to validate everything, save the new `epub` to make it compatible with Google Play Books (which sometimes have problems with ebooks from Calibre):
 
 ![Sigil](https://i.imgur.com/1RgdsBP.png)
 
-_Note: I don't know what Sigil does differently (apart from different structure - e.g. `Text`, `Styles`, `Images`, `Fonts`, `Audio`, `Video`, `Misc`, `toc.ncx`, `content.opf`), but it works better with Google Play Books._
+_Note: I don't know what Sigil does differently (apart from different structure - e.g. `Text/`, `Styles/`, `Images/`, `Fonts/`, `Audio/`, `Video/`, `Misc/`, `toc.ncx`, `content.opf`), but it works better with Google Play Books._
 
 # !DO NOT SHARE THESE EBOOKS IN THE PUBLIC, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
