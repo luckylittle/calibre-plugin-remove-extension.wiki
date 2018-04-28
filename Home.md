@@ -2,23 +2,23 @@
 
 ## Why does it exist?
 
-I was looking for ways how to extract ebooks from [Safari books online](http://techbus.safaribooksonline.com/).
+I was looking for ways how to extract ebooks from [Safari books online](http://techbus.safaribooksonline.com/) so i can read them on other devices. _Please note this is the OLD portal and not the NEW [O'Reilly Safari](https://www.safaribooksonline.com/)!_
 
-During my research, i found that there is a way how to export the books on your phone and then turn it into retail `*.epub` quite easily. This page explains step-by-step how to do this and how this plugin fits in the whole picture.
+During my research, i found that there is a way how to export the files on your phone and then turn it into retail ebooks with little effort. This page explains step-by-step how to do this and how this plugin fits in the whole picture.
 
 ## Requirements
 
-* [Safari books online](http://techbus.safaribooksonline.com/) subscription
+* [Safari books online](http://techbus.safaribooksonline.com/) account/subscription
 * Rooted Android phone
-* [Safari To Go app](https://play.google.com/store/apps/details?id=com.safaribooksonline)
-* [ES File Explorer File Manager](https://play.google.com/store/apps/details?id=com.estrongs.android.pop)
-* [safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795)
-* [Calibre](https://github.com/kovidgoyal/calibre/releases)
-* [Sigil-Ebook](https://github.com/Sigil-Ebook/Sigil/releases)
-* [My plugin](https://github.com/luckylittle/calibre-plugin-remove-extension)
+* [Safari To Go app v1.9.1](https://play.google.com/store/apps/details?id=com.safaribooksonline)
+* [ES File Explorer File Manager v1.1.2](https://play.google.com/store/apps/details?id=com.estrongs.android.pop)
+* [safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) - you'll need to have `xmllint`, `sed`, `wget`, `find`
+* [Calibre v3.21](https://github.com/kovidgoyal/calibre/releases)
+* [Sigil-Ebook v0.9.9](https://github.com/Sigil-Ebook/Sigil/releases)
+* [My plugin v0.0.2](https://github.com/luckylittle/calibre-plugin-remove-extension)
 * Bash
 
-# !DO NOT SHARE THESE EBOOKS, THE PICTURES CONTAIN UNIQUE WATERMARKS!
+# !DO NOT SHARE THESE EBOOKS IN THE PUBLIC, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
 ## Instructions
 
@@ -26,11 +26,11 @@ During my research, i found that there is a way how to export the books on your 
 
 ![Add to...](https://i.imgur.com/CFVarCE.jpg)
 
-2. Use ES File Explorer to copy folder `/data/media/0/Android/data/com.safaribooksonline/files/zips/<USERID?>-<EBOOKID>-xhtml/` (That is where the offline book is stored) from your Android phone to a different folder and then to your computer.
+2. Use ES File Explorer to copy folder `/data/media/0/Android/data/com.safaribooksonline/files/zips/<USERID?>-<EBOOKID>-xhtml/` (that is where the offline book is stored) from your Android phone to a different folder and then to your computer. There are many ways how to do it: i typically highlight the bookbag folder inside `../zips/`, select `Copy to`, choose `Downloads` folder on my phone. Once it is copied, i then go to `Downloads`, highlight the folder again, select `Compress` and zip it up. I transfer this zip file to my network share within the same app. Nice and easy, i don't even need USB cable. I then delete `Offline Bookbag` in the Safari app.
 
-3. Use [this](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) bash script to prepare files for import to Calibre. Run this script inside the `<USERID?>-<EBOOKID>-xhtml/` folder:
+3. Use [this](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) bash script to prepare files for import to Calibre. Copy and run this script inside the `<USERID?>-<EBOOKID>-xhtml/` folder:
 
-a)
+a) The folder structure looks like this at the beginning:
 
 ```bash
 .
@@ -44,7 +44,13 @@ publisher-style.css
 safari2go.sh
 ```
 
-b) You should end up with:
+b) Execute the script:
+
+```bash
+lmaly@lmaly  ~/Downloads/1234567-9781457191435-xhtml  ./safari2go.sh
+```
+
+c) You should end up with:
 
 ```bash
 .
@@ -60,13 +66,13 @@ metadata
 safari2go.sh
 ```
 
-4. Use `ebook-edit` Calibre binary, go to **Calibre** -> **File** - **Create new, empty book**.
+4. Run `ebook-edit` (Calibre binary), then go to **Calibre** -> **File** - **Create new, empty book**.
 
-a)
+a) Ebook editor looks like this:
 
 ![Calibre ebook editor](https://i.imgur.com/kY63j4E.png)
 
-b) Look up author and title in `metadata` file. Enter it here:
+b) Look up author and title in `metadata` file. Enter it in the next step:
 
 ![Create a new book](https://i.imgur.com/a5MxTSg.png)
 
@@ -108,16 +114,10 @@ _Note: Step 8 will ensure chapters and links between `xhtml` are correct._
 
 _Note: I don't know what Sigil does differently (apart from different structure - e.g. `Text`, `Styles`, `Images`, `Fonts`, `Audio`, `Video`, `Misc`, `toc.ncx`, `content.opf`), but it works better with Google Play Books._
 
-# !DO NOT SHARE THESE EBOOKS, THE PICTURES CONTAIN UNIQUE WATERMARKS!
+# !DO NOT SHARE THESE EBOOKS IN THE PUBLIC, THE PICTURES CONTAIN UNIQUE WATERMARKS!
+
+# SUPPORT THE AUTHORS IF YOU LIKE THEIR BOOKS!
 
 ***
 
-To do:
-
-* Add screenshots
-
-* Add more details to instructions
-
-***
-
-[_v1.1_]
+[_v1.2_] [_2018-04-28_]
