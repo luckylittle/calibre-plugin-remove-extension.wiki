@@ -1,4 +1,4 @@
-The goal of this page is to compare retail `EPUB` eBook [Hands-On Machine Learning on Google Cloud Platform](https://www.packtpub.com/big-data-and-business-intelligence/machine-learning-google-cloud-platform) with the eBook from [O'Reilly Safari Books Online](http://my.safaribooksonline.com/book/programming/machine-learning/9781788393485) exported using [my method](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki).
+The goal of this page is to compare retail `EPUB` eBook [Hands-On Machine Learning on Google Cloud Platform](https://www.packtpub.com/big-data-and-business-intelligence/machine-learning-google-cloud-platform) by Packt Publishing with the eBook from [O'Reilly Safari Books Online](http://my.safaribooksonline.com/book/programming/machine-learning/9781788393485) exported using [my method](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki).
 
 # Size
 
@@ -59,13 +59,13 @@ Safari images have watermarks, but the filenames are the same. Retail ebook has 
 
 `4f8a4031-ac43-4b35-8f26-cc11cdaa9757.png`: ![4f8a4031-ac43-4b35-8f26-cc11cdaa9757.png](https://i.imgur.com/vd0hxpr.png)
 
-_Note: Both images are linked in `book.opf` and `css/style.css`_
+_Note: Both of these images are linked in `book.opf` and `css/style.css`_
 
 # Comparison of HTML pages
 
-Both eBooks have 310 pages and they have exactly the same names.
+Both eBooks have 310 HTML pages/files and they have exactly the same names.
 
-* Cover page (`cover.xhtml`):
+## * Cover page (`cover.xhtml`):
 
 ```diff
 1,14c1,4
@@ -93,7 +93,7 @@ Both eBooks have 310 pages and they have exactly the same names.
 
 * Refer to [cover.xhtml (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/cover.xhtml-(retail-ebook)) & [cover.xhtml (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/cover.xhtml-(safari-ebook))
 
-* First page (`ebd643a8-3d53-4f07-a4a7-d592d250026e`):
+## * First page (`ebd643a8-3d53-4f07-a4a7-d592d250026e`):
 
 ```diff
 1,11c1,2
@@ -189,9 +189,9 @@ Both eBooks have 310 pages and they have exactly the same names.
 \ No newline at end of file
 ```
 
-* Refer to 
+* Refer to [First XHTML page (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/First-XHTML-page-(retail-ebook)) & [First XHTML page (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/First-XHTML-page-(safari-ebook))
 
-* Random page (`0034f596-c459-4f99-a08c-aa1b3e3c989b`):
+## * Random page (`0034f596-c459-4f99-a08c-aa1b3e3c989b`):
 
 ```diff
 1,11c1,2
@@ -770,6 +770,6 @@ Both eBooks have 310 pages and they have exactly the same names.
 
 * Each book has two - one that is `XHTML` and second one that is `NCX`
 
-* XHTML Refer to [toc.xhtml (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(retail-ebook)) & [toc.xhtml (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(safari-ebook))
+* `XHTML` - Refer to [toc.xhtml (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(retail-ebook)) & [toc.xhtml (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(safari-ebook))
 
-* NCX Refer to [toc.ncx (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(retail-ebook)) & [toc.ncx (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(safari-ebook))
+* `NCX` - Refer to [toc.ncx (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(retail-ebook)) & [toc.ncx (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(safari-ebook))
