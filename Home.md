@@ -145,5 +145,3 @@ _Note: I don't know what Sigil does differently (apart from different structure 
 # SUPPORT THE AUTHORS IF YOU LIKE THEIR BOOKS!
 
 ***
-
-[_v1.2_] [_2018-04-28_]
