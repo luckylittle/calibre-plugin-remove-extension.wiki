@@ -91,6 +91,8 @@ Both eBooks have 310 pages and they have exactly the same names.
 \ No newline at end of file
 ```
 
+* Refer to 
+
 * First page (`ebd643a8-3d53-4f07-a4a7-d592d250026e`):
 
 ```diff
@@ -187,6 +189,8 @@ Both eBooks have 310 pages and they have exactly the same names.
 \ No newline at end of file
 ```
 
+* Refer to 
+
 * Random page (`0034f596-c459-4f99-a08c-aa1b3e3c989b`):
 
 ```diff
@@ -252,6 +256,8 @@ Both eBooks have 310 pages and they have exactly the same names.
 >         </section></content></body></html>
 \ No newline at end of file
 ```
+
+* Refer to 
 
 # CSS Style comparison
 
@@ -759,7 +765,11 @@ Both eBooks have 310 pages and they have exactly the same names.
 < /* END OF CDP-1645 */
 ```
 
-# com.apple.ibooks.display-options
+* Refer to 
+
+# META-INF/com.apple.ibooks.display-options
+
+* This file only exists in retail eBook:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8" ?>
@@ -769,3 +779,11 @@ Both eBooks have 310 pages and they have exactly the same names.
     </platform>
 </display_options>
 ```
+
+# OPF
+
+* Retail eBook's OPF filename is `book.opf`, whereas Safari is `metadata.opf`
+
+* There are lot's of differences (`1,1042c1,1007`) to use the diff.
+
+* Refer to 
