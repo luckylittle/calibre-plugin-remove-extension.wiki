@@ -91,7 +91,7 @@ Both eBooks have 310 pages and they have exactly the same names.
 \ No newline at end of file
 ```
 
-* Refer to 
+* Refer to [cover.xhtml (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/cover.xhtml-(retail-ebook)) & [cover.xhtml (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/cover.xhtml-(safari-ebook))
 
 * First page (`ebd643a8-3d53-4f07-a4a7-d592d250026e`):
 
@@ -257,33 +257,11 @@ Both eBooks have 310 pages and they have exactly the same names.
 \ No newline at end of file
 ```
 
-* Refer to 
+* Refer to [Random XHTML page (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/Random-XHTML-page-(retail-ebook)) & [Random XHTML page (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/Random-XHTML-page-(safari-ebook))
 
 # CSS Style comparison
 
 ```diff
-1,14c1,4
-< <?xml version="1.0" encoding="utf-8" standalone="no"?>
-< <html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" xml:lang="en" lang="en">
-<     <head>
-<         <title>Hands-On Machine Learning on Google Cloud Platform</title>
-<         <meta charset="utf-8"/>
-<         <link rel="stylesheet" href="css/style.css" type="text/css" />
-<         <meta name="EPB-UUID" content="978-1-78839-887-9" />
-<     </head>
-<     <body>
-<         <figure id="cover-image">
-<             <img class="cover-image" src="assets/ebf1b74c-35fc-43c1-967d-f1f0d15bb9c6.png" alt="Hands-On Machine Learning on Google Cloud Platform" />
-<         </figure>
-<     </body>
-< </html>
----
-> <?xml version='1.0' encoding='utf-8'?>
-> <html xmlns="http://www.w3.org/1999/xhtml"><head/><body><content id="9781788393485/cover_xhtml" format="xhtml" nodetypeset="all" previewonerror="true"><figure id="cover-image">
->             <img src="../images/9781788393485/assets/assets/ebf1b74c-35fc-43c1-967d-f1f0d15bb9c6.png" class="epub__cover-image" alt="Hands-On Machine Learning on Google Cloud Platform"/>
->         </figure></content></body></html>
-\ No newline at end of file
- ✘ lmaly@lucian  ~/Downloads  diff style_retail.css style_safari.css 
 1,160c1,135
 < /*
 <     this style is applied everywhere in the admin pages of WP where the post is. (@dfd)
@@ -765,7 +743,7 @@ Both eBooks have 310 pages and they have exactly the same names.
 < /* END OF CDP-1645 */
 ```
 
-* Refer to 
+* Refer to [css/style.css (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/css-style.css-(retail-ebook)) & [css/style.css (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/css-style.css-(safari-ebook))
 
 # META-INF/com.apple.ibooks.display-options
 
@@ -786,10 +764,12 @@ Both eBooks have 310 pages and they have exactly the same names.
 
 * There are lot's of differences (`1,1042c1,1007`) to use the diff.
 
-* Refer to 
+* Refer to [metadata.opf (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/metadata.opf-(retail-ebook)) & [metadata.opf (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/metadata.opf-(safari-ebook))
 
 # TOC (Table Of Content)
 
 * Each book has two - one that is `XHTML` and second one that is `NCX`
 
-* Refer to 
+* XHTML Refer to [toc.xhtml (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(retail-ebook)) & [toc.xhtml (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.xhtml-(safari-ebook))
+
+* NCX Refer to [toc.ncx (retail ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(retail-ebook)) & [toc.ncx (safari ebook)](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/toc.ncx-(safari-ebook))
