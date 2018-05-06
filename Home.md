@@ -140,6 +140,10 @@ _Note: I don't know what Sigil does differently (apart from different structure 
 
 <br><br>
 
+## Contributions
+
+See the [Case study / comparison](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki/Case-study---comparison) on this Wiki to understand what are the differences between retail Packt Publishing eBook and Safari eBook that was exported using this method. More improvements to [safari2go.sh](https://gist.github.com/luckylittle/42c71d1f7b701aa964919148b1805795) could be done in the future, as a result of this comparison.
+
 # !DO NOT SHARE THESE EBOOKS IN THE PUBLIC, THE PICTURES CONTAIN UNIQUE WATERMARKS!
 
 # SUPPORT THE AUTHORS IF YOU LIKE THEIR BOOKS!
