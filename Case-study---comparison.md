@@ -1,4 +1,4 @@
-The goal of this page is to compare retail eBook [Hands-On Machine Learning on Google Cloud Platform](https://www.packtpub.com/big-data-and-business-intelligence/machine-learning-google-cloud-platform) with the eBook from [O'Reilly Safari Books Online](http://my.safaribooksonline.com/book/programming/machine-learning/9781788393485) exported using [my method](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki).
+The goal of this page is to compare retail `EPUB` eBook [Hands-On Machine Learning on Google Cloud Platform](https://www.packtpub.com/big-data-and-business-intelligence/machine-learning-google-cloud-platform) with the eBook from [O'Reilly Safari Books Online](http://my.safaribooksonline.com/book/programming/machine-learning/9781788393485) exported using [my method](https://github.com/luckylittle/calibre-plugin-remove-extension/wiki).
 
 # Size
 
@@ -780,10 +780,16 @@ Both eBooks have 310 pages and they have exactly the same names.
 </display_options>
 ```
 
-# OPF
+# OPF (Open Packaging Format)
 
 * Retail eBook's OPF filename is `book.opf`, whereas Safari is `metadata.opf`
 
 * There are lot's of differences (`1,1042c1,1007`) to use the diff.
+
+* Refer to 
+
+# TOC (Table Of Content)
+
+* Each book has two - one that is `XHTML` and second one that is `NCX`
 
 * Refer to 
