@@ -758,3 +758,14 @@ Both eBooks have 310 pages and they have exactly the same names.
 < 
 < /* END OF CDP-1645 */
 ```
+
+# com.apple.ibooks.display-options
+
+```xml
+<?xml version="1.0" encoding="UTF-8" ?>
+<display_options>
+    <platform name="*">
+        <option name="specified-fonts">true</option>
+    </platform>
+</display_options>
+```
